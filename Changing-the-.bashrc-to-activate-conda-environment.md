@@ -1,18 +1,6 @@
-# Machine Setup V1 (Remote)
-
-- Log into tesla/aiken.
-    ```console
-    foo@bar:-$ ssh e17***@tesla.ce.pdn.ac.lk
-    ```
-- Log into turing from it.
-    ```
-    e17**@turing:-$ ssh e17***@turing.ce.pdn.ac.lk
-    ```
-- Create a .bashrc file.
-    ```
-    nano .bashrc
-    ```
-- Replace it's content with the following.
+The following guidelines need to be followed to **train and run the TCP code in turing server**.
+- Log into turing server. 
+- Replace the content inside .bashrc with the following
     ```
     # !! Contents within this block are managed by 'conda init' !!
     if [ -d /storage/scratch/e17-4yp-autonomous-driving/anaconda3 ]; then
@@ -37,7 +25,6 @@
     fi
     # <<< conda initialize <<<
     ```
-    This script is to setup the conda environment.
 - Run the following commmands to activate the conda environment.
     ```console
     e17***@turing:~$ source ~/.bashrc
