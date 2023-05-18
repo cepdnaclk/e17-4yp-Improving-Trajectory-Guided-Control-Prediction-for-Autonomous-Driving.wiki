@@ -1,2 +1,2 @@
 * [Home](https://github.com/cepdnaclk/e17-4yp-Improving-Trajectory-Guided-Control-Prediction-for-Autonomous-Driving/wiki)
-* [Setting up the dev environment](https://github.com/cepdnaclk/e17-4yp-Improving-Trajectory-Guided-Control-Prediction-for-Autonomous-Driving/wiki/Test)
+* [Setting up the dev environment](https://github.com/cepdnaclk/e17-4yp-Improving-Trajectory-Guided-Control-Prediction-for-Autonomous-Driving/wiki/Setting-up-the-dev-environment)
